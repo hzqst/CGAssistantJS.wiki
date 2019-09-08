@@ -15,7 +15,9 @@ start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst -s
 * 创建一个.bat批处理文件，用记事本打开，填入以下内容：
 
 taskkill /f /im:CGAssistant.exe
+
 taskkill /f /im:node.exe
+
 taskkill /f /im:cg_item_6000.exe
 
 保存以后，双击该批处理文件，即可快速关闭所有CGA和魔力进程。
