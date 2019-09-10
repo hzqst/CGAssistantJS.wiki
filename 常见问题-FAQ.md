@@ -18,3 +18,13 @@
 * 如何设置自动丢弃？
 
 右键物品->添加到自动丢弃即可。或者手动在自动丢弃的输入框里输入物品名或者 #加上物品id 如 #15630 之后回车 即可。
+
+* 如何在灵堂刷声望？
+
+不带宠（记得把装备全下了或者带800回力，否则很快身上装备就烂光了）：
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/12.png?raw=true)
+
+带宠（推荐7级以上的猪人，230的血量足够支撑你烧1500的蓝而不被小石像怪打死，太高级的可能会因为调教等级问题忠诚不够出现nono）：
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/13.png?raw=true)
