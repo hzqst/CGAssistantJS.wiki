@@ -21,7 +21,7 @@
 
 * 如何在灵堂刷声望？
 
-通用挂机脚本->灵堂门口->回补提醒->ok->回廊护士回补->固定组队->回补血量随意写->5蓝回补
+加载 通用挂机脚本.js->灵堂门口->回补提醒->ok->回廊护士回补->固定组队->回补血量随意写->5蓝回补
 
 不带宠（记得把装备全下了或者带800回力，否则很快身上装备就烂光了），如果是气绝可以把15改成5：
 
@@ -30,3 +30,17 @@
 带宠（推荐7级以上的猪人，230的血量足够支撑你烧1500的蓝而不被小石像怪打死，太高级的可能会因为调教等级问题忠诚不够出现nono），如果是气绝可以把15改成5：
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/13.png?raw=true)
+
+* 如何刷咬花
+
+加载 咬花.js 勾上 自动重启脚本，并如下设置
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/14.png?raw=true)
+
+一般职业：
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/15.png?raw=true)
+
+圣骑暗骑（不想逃跑损失声望上限）：
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/16.png?raw=true)
