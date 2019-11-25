@@ -8,7 +8,7 @@
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/20.png?raw=true)
 
-如果有进程占用，则根据PID（最右边那一列）在任务管理器里寻找到该进程，将其结束。
+如果有进程占用4396端口，则根据PID（最右边那一列）在任务管理器里寻找到该进程，将其结束。
 
 如果任务管理器里没有PID这一列，你可以通过如图所示方式打开。
 
