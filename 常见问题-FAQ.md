@@ -1,20 +1,20 @@
 * 附加进程失败，读取共享内存失败
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/1.png?raw=true)
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/19.png?raw=true)
 
-1、尝试管理员权限启动CGAssistant
+1、尝试以管理员权限启动CGAssistant
 
 2、如果(1)不行，则在cmd中输入netstat -ano查看是什么进程占用的4396端口，0.0.0.0开头的和127.0.0.0开头都要看。
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/19.png?raw=true)
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/20.png?raw=true)
 
 如果有进程占用，则根据PID（最右边那一列）在任务管理器里寻找到该进程，将其结束。
 
-如果任务管理器里没有PID这一列，你可以通过如下方式打开。
-
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/20.png?raw=true)
+如果任务管理器里没有PID这一列，你可以通过如图所示方式打开。
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/21.png?raw=true)
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/22.png?raw=true)
 
 * 为什么脚本自动寻路到某个地图之后就原地站着不继续走了（一般是固定大地图如芙蕾雅、索奇亚、莎莲娜、肯吉罗岛这种）
 
