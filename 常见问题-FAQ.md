@@ -1,3 +1,7 @@
+* CGAssistant.exe不是有效的Win32程序
+
+不支持XP，换win7或者win10。
+
 * 附加进程失败，读取共享内存失败
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/19.png?raw=true)
