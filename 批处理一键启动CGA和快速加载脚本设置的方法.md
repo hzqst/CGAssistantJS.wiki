@@ -7,6 +7,7 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 保存以后，双击该批处理文件，即可快速启动CGA并加载脚本和设置。
 
 * 参数说明：
+
 -gametype 区服
 
 -loginuser 通行证账号
