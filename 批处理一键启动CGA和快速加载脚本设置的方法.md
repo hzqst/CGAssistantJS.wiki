@@ -8,16 +8,27 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 
 * 参数说明：
 -gametype 区服
+
 -loginuser 通行证账号
+
 -loginpwd 通行证密码
+
 -gid 子账号
+
 -server 服务器线路
+
 -character 1代表左边角色 2代表右边角色
+
 -autologin 自动登录打勾
+
 -loadscript 加载的脚本路径
+
 -scriptautorestart 脚本自动重启打勾
+
 -injuryprotect 受伤停止脚本打勾
+
 -soulprotect 掉魂停止脚本打勾
+
 -loadsettings 加载的个人配置路径
 
 * 范例
