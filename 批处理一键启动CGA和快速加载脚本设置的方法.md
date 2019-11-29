@@ -6,6 +6,8 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 
 保存以后，双击该批处理文件，即可快速启动CGA并加载脚本和设置。
 
+如果一次开多个账号会连不上服务器可以尝试在每两行start之间增加timeout 30，表示启动两个CAG之间间隔30秒。
+
 * 参数说明：
 
 -gametype 区服
@@ -34,7 +36,11 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 
 * 范例
 
-start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+
+timeout 10
+
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
 # 快速关闭所有CGA和魔力进程
 
