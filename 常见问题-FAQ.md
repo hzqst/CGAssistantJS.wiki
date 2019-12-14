@@ -2,6 +2,12 @@
 
 不支持XP，换win7或者win10。
 
+* 运行脚本显示Cannot find module 'bindings'
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/23.png?raw=true)
+
+CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
+
 * 附加进程失败，读取共享内存失败
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/19.png?raw=true)
