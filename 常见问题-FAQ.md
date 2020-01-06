@@ -83,6 +83,16 @@ CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/16.png?raw=true)
 
+## 封印如何刷精灵盟约？
+
+自动战斗界面添加使用物品：@40
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/25.png?raw=true)
+
+加载 通用挂机脚本.js->自己选择合适的练级地点(推荐营地)->回补提醒->买封印卡->ok->回廊护士回补->固定组队->设置一个合适的回补血量蓝量
+
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/26.png?raw=true)
+
 ## 任务脚本如何使用？为什么我组队启动脚本之后就登出了？
 
 主目录下提供的几乎所有任务脚本都支持组队跑/单跑。组队跑需要自己先组好队，然后**队员先启动脚本，队长最后启动脚本**。如果是转职保证书脚本则必须在所有人启动脚本之后再输入数字启动指令。
