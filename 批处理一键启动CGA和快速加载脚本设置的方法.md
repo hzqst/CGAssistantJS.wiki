@@ -2,7 +2,7 @@
 
 * 在CGA根目录下创建一个.bat批处理文件，用记事本打开，填入以下内容：
 
-start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=[通行证账号] -loginpwd=[通行证密码] -gid=[子账号] -server=[服务器线路填1~10] -character=[左侧角色或者右侧角色分别填1或2] -autologin -loadscript="[指向加载脚本的绝对路径]" -scriptautorestart -injuryprotect -soulprotect -loadsettings="[指向角色配置信息json文件的绝对路径]"
+start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=[通行证密码] -gid=[子账号] -server=[服务器线路] -character=[左侧角色或者右侧角色分别填1或2] -autologin -loadscript="[指向加载脚本的绝对路径]" -scriptautorestart -injuryprotect -soulprotect -loadsettings="[指向角色配置信息json文件的绝对路径]"
 
 保存以后，双击该批处理文件，即可快速启动CGA并加载脚本和设置。
 
@@ -10,7 +10,7 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 
 * 参数说明：
 
--gametype 区服
+-gametype 区服，道具电信填4，道具网通填40，其他服不支持
 
 -loginuser 通行证账号
 
@@ -18,7 +18,7 @@ start CGAssistant.exe -gametype=[道具服填4，其他服不支持] -loginuser=
 
 -gid 子账号
 
--server 服务器线路
+-server 服务器线路，填1~10
 
 -character 1代表左边角色 2代表右边角色
 
