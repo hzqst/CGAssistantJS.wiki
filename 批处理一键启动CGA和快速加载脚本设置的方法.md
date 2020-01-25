@@ -6,9 +6,9 @@ start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=
 
 保存以后，双击该批处理文件，即可快速启动CGA并加载脚本和设置。
 
-如果一次开多个账号会连不上服务器可以尝试在每两行start之间增加timeout 30，表示启动两个CAG之间间隔30秒。
+如果一次瞬间开多个账号经常连不上服务器，可以尝试在每两行start之间增加timeout XX，表示启动两个CAG之间间隔XX秒。
 
-注意：**.bat文件必须以ANSI编码保存。**如果使用UTF8则会出现中文乱码的问题，导致中文路径无法识别。
+### 注意：bat文件必须以ANSI编码保存。如果使用UTF8则会出现中文乱码的问题，导致中文路径无法识别。
 
 * 参数说明：
 
@@ -36,11 +36,11 @@ start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=
 
 -loadsettings 加载的个人配置路径
 
-* 范例
+* 范例 (启动两个CGA，间隔15秒)
 
 start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
-timeout 10
+timeout 15
 
 start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
