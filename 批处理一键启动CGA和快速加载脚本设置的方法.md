@@ -8,6 +8,8 @@ start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=
 
 如果一次开多个账号会连不上服务器可以尝试在每两行start之间增加timeout 30，表示启动两个CAG之间间隔30秒。
 
+注意：**.bat文件必须以ANSI编码保存。**如果使用UTF8则会出现中文乱码的问题，导致中文路径无法识别。
+
 * 参数说明：
 
 -gametype 区服，道具电信填4，道具网通填40，其他服不支持
