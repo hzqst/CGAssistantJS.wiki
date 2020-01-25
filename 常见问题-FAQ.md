@@ -1,6 +1,8 @@
 ## CGAssistant.exe不是有效的Win32程序
 
-不支持XP，换win7或者win10。
+![](https://github.com/hzqst/CGAssistantJS/blob/master/img/31.png?raw=true)
+
+CGA不支持XP，建议换win10或者win7。
 
 ## 运行脚本显示Cannot find module 'bindings'
 
