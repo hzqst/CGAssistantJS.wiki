@@ -66,7 +66,9 @@ CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 ## 封印如何刷精灵盟约？
 
-自动战斗界面添加使用物品：@40
+自动战斗界面
+
+如图设置：第一行如果物品栏不包含@40则逃跑或登出，第二行设置使用物品：@40。
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/25.png?raw=true)
 
