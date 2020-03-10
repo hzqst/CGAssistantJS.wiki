@@ -8,12 +8,12 @@
 
 ![](https://github.com/hzqst/CGAssistantJS/blob/master/img/31.png?raw=true)
 
+CGA不支持XP，建议换win10或者win7。
+
 ## 无法启动此程序，因为计算机中丢失api-ms-win-crt-runtime-l1-1-0.dll
 
 安装vc运行库：
 https://aka.ms/vs/15/release/VC_redist.x86.exe
-
-CGA不支持XP，建议换win10或者win7。
 
 ## 运行脚本显示Cannot find module 'bindings'
 
