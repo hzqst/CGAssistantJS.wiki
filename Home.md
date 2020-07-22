@@ -1,4 +1,4 @@
-Welcome to the CGAssistantJS wiki!
+CGAssistant wiki
 
 提交BUG： 
 
