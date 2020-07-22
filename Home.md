@@ -7,3 +7,5 @@ CGAssistant wiki
 或 https://github.com/hzqst/CGAssistantJS/issues 
 
 或 https://gitee.com/hzqst/CGAssistantJS/issues
+
+入门建议直接从根目录的"通用挂机脚本.js"开始学习
