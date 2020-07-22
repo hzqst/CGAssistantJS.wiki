@@ -1,4 +1,3 @@
-|-- CGAssistant
     |-- cgaapi.js **封装了大多数功能的库，为脚本提供API**
     |-- CGAHook.dll **注入魔力进程的功能核心库**
     |-- CGAssistant.exe **CGA主进程**
