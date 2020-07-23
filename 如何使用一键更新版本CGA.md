@@ -6,7 +6,7 @@
 
 ## 如何判断更新成功？
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/34.png?raw=true)
+![](/hzqst/CGAssistantJS/blob/master/img/34.png?raw=true)
 
 如图所示，没出现error字样即为更新成功
 
