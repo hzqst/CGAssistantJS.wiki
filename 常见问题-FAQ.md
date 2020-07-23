@@ -6,7 +6,7 @@
 
 ## CGAssistant.exe不是有效的Win32程序
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/31.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/31.png?raw=true)
 
 CGA不支持XP，建议换win10或者win7。
 
@@ -17,27 +17,27 @@ https://aka.ms/vs/15/release/VC_redist.x86.exe
 
 ## 运行脚本显示Cannot find module 'bindings'
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/23.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/23.png?raw=true)
 
 CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 ## 附加进程失败，读取共享内存失败
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/19.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/19.png?raw=true)
 
 1、尝试以管理员权限启动CGAssistant
 
 2、如果(1)不行，则在cmd中输入netstat -ano查看是什么进程占用的4396端口，0.0.0.0开头的和127.0.0.0开头都要看。
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/20.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/20.png?raw=true)
 
 如果有进程占用4396端口，则根据PID（最右边那一列）在任务管理器里寻找到该进程，将其结束。
 
 如果任务管理器里没有PID这一列，你可以通过如图所示方式打开。
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/21.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/21.png?raw=true)
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/22.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/22.png?raw=true)
 
 ## 为什么脚本自动寻路到某个地图之后就原地站着不继续走了？为什么脚本走到某个地方就会卡住？
 
@@ -49,25 +49,25 @@ CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 不带宠（记得把装备全下了或者带800回力，否则很快身上装备就烂光了），如果是气绝可以把15改成5：
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/12.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/12.png?raw=true)
 
 带宠（推荐7级以上的猪人，230的血量足够支撑你烧1500的蓝而不被小石像怪打死，太高级的可能会因为调教等级问题忠诚不够出现nono），如果是气绝可以把15改成5：
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/13.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/13.png?raw=true)
 
 ## 如何刷咬花
 
 加载 咬花.js 勾上 自动重启脚本，并如下设置
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/14.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/14.png?raw=true)
 
 一般职业：
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/15.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/15.png?raw=true)
 
 圣骑暗骑（不想逃跑损失声望上限）：
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/16.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/16.png?raw=true)
 
 ## 封印如何刷精灵盟约？
 
@@ -75,11 +75,11 @@ CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 如图设置：第一行如果物品栏不包含@40则逃跑或登出，第二行设置使用物品：@40。
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/25.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/25.png?raw=true)
 
 加载 通用挂机脚本.js->自己选择合适的练级地点(推荐营地)->子插件添加[回补提醒]->子插件添加[买封印卡]->ok->回廊护士回补->固定组队->设置一个合适的回补血量蓝量
 
-![](https://github.com/hzqst/CGAssistantJS/blob/master/img/26.png?raw=true)
+![](/hzqst/CGAssistantJS/raw/master/img/26.png?raw=true)
 
 ## 任务脚本如何使用？为什么我组队启动脚本之后就登出了？
 
