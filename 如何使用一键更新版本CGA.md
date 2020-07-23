@@ -12,8 +12,16 @@
 
 ## 如何判断更新失败？
 
+提示内容包含"error"字样即为更新失败
+
+### 提示 error: Your local change to the following files...
+
 ![](/hzqst/CGAssistantJS/raw/master/img/35.png)
 
-如果提示error即为更新失败，需要删除/CGAssistant文件夹（注意备份你的个人设置和私有脚本）再重新双击运行：点我自动更新.bat
+说明你修改过CGA自带的脚本导致无法更新，请删除/CGAssistant文件夹（注意备份你的个人设置和私有脚本）再重新双击运行：点我自动更新.bat
 
-如果提示Unlink of file 'xxxxxx' failed, Should I try again? 请关闭所有的cga和魔力进程然后再试。
+### 提示 Unlink of file 'xxxxxx' failed, Should I try again?
+
+![](/hzqst/CGAssistantJS/raw/master/img/36.png)
+
+有CGA相关进程正在运行中导致无法更新，请关闭所有的cga和魔力进程然后再试。
