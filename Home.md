@@ -1,5 +1,7 @@
 CGAssistant wiki
 
+![](/hzqst/CGAssistantJS/raw/master/img/logo.png)
+
 提交BUG： 
 
 群号 300303705 
