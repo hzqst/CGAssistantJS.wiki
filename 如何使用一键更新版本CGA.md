@@ -6,13 +6,13 @@
 
 ## 如何判断更新成功？
 
-![](CGAssistantJS/raw/master/img/34.png)
+![](/CGAssistantJS/raw/master/img/34.png)
 
 如图所示，没出现error字样即为更新成功
 
 ## 如何判断更新失败？
 
-![](CGAssistantJS/raw/master/img/35.png)
+![](/CGAssistantJS/raw/master/img/35.png)
 
 如果提示error即为更新失败，需要删除/CGAssistant文件夹（注意备份你的个人设置和私有脚本）再重新双击运行：点我自动更新.bat
 
