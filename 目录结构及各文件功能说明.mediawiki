@@ -1,26 +1,9 @@
     |-- cgaapi.js **封装了大多数功能的库，为脚本提供API**
     |-- CGAHook.dll **注入魔力进程的功能核心库**
     |-- CGAssistant.exe **CGA主进程**
-    |-- msvcp140.dll
-    |-- navigator.js
-    |-- node.exe
+    |-- navigator.js **寻路脚本，只能由CGA自动调用，不可自行加载**
     |-- package-lock.json
     |-- POLCN_Launcher.exe **ywt登录器，用于自动登录**
-    |-- Qt5Core.dll
-    |-- Qt5Gui.dll
-    |-- Qt5Network.dll
-    |-- Qt5Positioning.dll
-    |-- Qt5PrintSupport.dll
-    |-- Qt5Qml.dll
-    |-- Qt5Quick.dll
-    |-- Qt5QuickWidgets.dll
-    |-- Qt5SerialPort.dll
-    |-- Qt5Sql.dll
-    |-- Qt5Svg.dll
-    |-- Qt5Widgets.dll
-    |-- README.md
-    |-- ucrtbase.dll
-    |-- vcruntime140.dll
     |-- 刷王冠小猫帽.js
     |-- 十年戒指.js
     |-- 双王.js
@@ -49,11 +32,8 @@
     |-- 长期工作证.js
     |-- 飞碟摆摊治疗.js
     |-- 高速遇敌.js
-    |-- bearer
-    |   |-- qgenericbearer.dll
-    |   |-- qnativewifibearer.dll
     |-- chatdb
-    |   |-- placeholder
+    |   |-- placeholder **聊天记录，暂未开放**
     |-- emogua **群友西瓜贡献的第三方脚本，中文命名的脚本都可以直接加载**
     |   |-- wrapper.js
     |   |-- component
@@ -88,55 +68,6 @@
     |       |-- 140-160.js
     |       |-- 60-140.js
     |       |-- 罪1.js
-    |-- iconengines
-    |   |-- qsvgicon.dll
-    |-- imageformats
-    |   |-- qdds.dll
-    |   |-- qgif.dll
-    |   |-- qicns.dll
-    |   |-- qico.dll
-    |   |-- qjpeg.dll
-    |   |-- qsvg.dll
-    |   |-- qtga.dll
-    |   |-- qtiff.dll
-    |   |-- qwbmp.dll
-    |   |-- qwebp.dll
-    |-- img
-    |   |-- 1.png
-    |   |-- 10.png
-    |   |-- 11.png
-    |   |-- 12.png
-    |   |-- 13.png
-    |   |-- 14.png
-    |   |-- 15.png
-    |   |-- 16.png
-    |   |-- 17.png
-    |   |-- 18.png
-    |   |-- 19.png
-    |   |-- 2.png
-    |   |-- 20.png
-    |   |-- 21.png
-    |   |-- 22.png
-    |   |-- 23.png
-    |   |-- 24.png
-    |   |-- 25.png
-    |   |-- 26.png
-    |   |-- 27.png
-    |   |-- 28.png
-    |   |-- 29.png
-    |   |-- 3.png
-    |   |-- 30.png
-    |   |-- 31.png
-    |   |-- 32.png
-    |   |-- 33.png
-    |   |-- 34.png
-    |   |-- 35.png
-    |   |-- 4.png
-    |   |-- 5.png
-    |   |-- 6.png
-    |   |-- 7.png
-    |   |-- 8.png
-    |   |-- 9.png
     |-- leo **群友红叶散落贡献的第三方脚本，中文命名的脚本都可以直接加载**
     |   |-- bank.js
     |   |-- battle-sets.js
@@ -298,120 +229,6 @@
     |   |-- 逃跑.json
     |   |-- 通用配置--传教.json
     |   |-- 通用配置--小号.json
-    |-- platforms
-    |   |-- qwindows.dll
-    |-- position
-    |   |-- qtposition_geoclue.dll
-    |   |-- qtposition_positionpoll.dll
-    |   |-- qtposition_serialnmea.dll
-    |   |-- qtposition_winrt.dll
-    |-- printsupport
-    |   |-- windowsprintersupport.dll
-    |-- qmltooling
-    |   |-- qmldbg_debugger.dll
-    |   |-- qmldbg_inspector.dll
-    |   |-- qmldbg_local.dll
-    |   |-- qmldbg_messages.dll
-    |   |-- qmldbg_native.dll
-    |   |-- qmldbg_nativedebugger.dll
-    |   |-- qmldbg_preview.dll
-    |   |-- qmldbg_profiler.dll
-    |   |-- qmldbg_quickprofiler.dll
-    |   |-- qmldbg_server.dll
-    |   |-- qmldbg_tcp.dll
-    |-- Release
-    |   |-- node_cga.node
-    |-- resources
-    |   |-- icudtl.dat
-    |   |-- qtwebengine_devtools_resources.pak
-    |   |-- qtwebengine_resources.pak
-    |   |-- qtwebengine_resources_100p.pak
-    |   |-- qtwebengine_resources_200p.pak
-    |-- scenegraph
-    |   |-- qsgd3d12backend.dll
-    |-- sqldrivers
-    |   |-- qsqlite.dll
-    |   |-- qsqlmysql.dll
-    |   |-- qsqlodbc.dll
-    |   |-- qsqlpsql.dll
-    |-- styles
-    |   |-- qwindowsvistastyle.dll
-    |-- translations
-    |   |-- qt_ar.qm
-    |   |-- qt_bg.qm
-    |   |-- qt_ca.qm
-    |   |-- qt_cs.qm
-    |   |-- qt_da.qm
-    |   |-- qt_de.qm
-    |   |-- qt_en.qm
-    |   |-- qt_es.qm
-    |   |-- qt_fi.qm
-    |   |-- qt_fr.qm
-    |   |-- qt_gd.qm
-    |   |-- qt_he.qm
-    |   |-- qt_hu.qm
-    |   |-- qt_it.qm
-    |   |-- qt_ja.qm
-    |   |-- qt_ko.qm
-    |   |-- qt_lv.qm
-    |   |-- qt_pl.qm
-    |   |-- qt_ru.qm
-    |   |-- qt_sk.qm
-    |   |-- qt_uk.qm
-    |   |-- qtwebengine_locales
-    |       |-- am.pak
-    |       |-- ar.pak
-    |       |-- bg.pak
-    |       |-- bn.pak
-    |       |-- ca.pak
-    |       |-- cs.pak
-    |       |-- da.pak
-    |       |-- de.pak
-    |       |-- el.pak
-    |       |-- en-GB.pak
-    |       |-- en-US.pak
-    |       |-- es-419.pak
-    |       |-- es.pak
-    |       |-- et.pak
-    |       |-- fa.pak
-    |       |-- fi.pak
-    |       |-- fil.pak
-    |       |-- fr.pak
-    |       |-- gu.pak
-    |       |-- he.pak
-    |       |-- hi.pak
-    |       |-- hr.pak
-    |       |-- hu.pak
-    |       |-- id.pak
-    |       |-- it.pak
-    |       |-- ja.pak
-    |       |-- kn.pak
-    |       |-- ko.pak
-    |       |-- lt.pak
-    |       |-- lv.pak
-    |       |-- ml.pak
-    |       |-- mr.pak
-    |       |-- ms.pak
-    |       |-- nb.pak
-    |       |-- nl.pak
-    |       |-- pl.pak
-    |       |-- pt-BR.pak
-    |       |-- pt-PT.pak
-    |       |-- ro.pak
-    |       |-- ru.pak
-    |       |-- sk.pak
-    |       |-- sl.pak
-    |       |-- sr.pak
-    |       |-- sv.pak
-    |       |-- sw.pak
-    |       |-- ta.pak
-    |       |-- te.pak
-    |       |-- th.pak
-    |       |-- tr.pak
-    |       |-- uk.pak
-    |       |-- vi.pak
-    |       |-- zh-CN.pak
-    |       |-- zh-TW.pak
     |-- 通用挂机脚本 **通用挂机挂载的插件，里面的所有脚本均不可直接加载，必须作为根目录下通用挂机脚本的插件自动挂载**
         |-- 主插件
         |   |-- 五转碎片.js
