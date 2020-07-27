@@ -10,8 +10,4 @@ CGAssistant wiki
 
 或 https://gitee.com/hzqst/CGAssistantJS/issues
 
-入门建议直接从根目录的"通用挂机脚本.js"开始学习
-
-入门修改脚本建议使用notepad++
-
-进阶建议使用Visual Studio Code
+入门使用脚本建议直接从根目录的"通用挂机脚本.js"开始学习
