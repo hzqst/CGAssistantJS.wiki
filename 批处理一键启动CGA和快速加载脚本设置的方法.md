@@ -2,7 +2,7 @@
 
 * 在CGA根目录下创建一个.bat批处理文件，用记事本打开，填入以下内容：
 
-`start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=[通行证密码] -gid=[子账号] -server=[服务器线路] -character=[左侧角色或者右侧角色分别填1或2] -autologin -loadscript="[指向加载脚本的绝对路径]" -scriptautorestart -scriptautoterm -injuryprotect -soulprotect -loadsettings="[指向角色配置信息json文件的绝对路径]"`
+`start CGAssistant.exe -gametype=[区服] -loginuser=[通行证账号] -loginpwd=[通行证密码] -gid=[子账号] -server=[服务器线路] -character=[左侧角色或者右侧角色分别填1或2] -autologin -autochangeserver -loadscript="[指向加载脚本的绝对路径]" -scriptautorestart -injuryprotect -soulprotect -loadsettings="[指向角色配置信息json文件的绝对路径]"`
 
 保存以后，双击该批处理文件，即可快速启动CGA并加载脚本和设置。
 
@@ -26,11 +26,13 @@
 
 -autologin 自动登录打勾
 
+-skipupdate 禁用登录器更新打勾
+
+-autochangeserver 自动换线打勾
+
 -loadscript 加载的脚本路径
 
 -scriptautorestart 脚本自动重启打勾
-
--scriptautoterm 不在服务器中时脚本自动停止打勾
 
 -injuryprotect 受伤停止脚本打勾
 
@@ -40,11 +42,11 @@
 
 * 范例 (启动两个CGA，间隔15秒)
 
-start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
 timeout 15
 
-start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
 # 快速关闭所有CGA和魔力进程
 
