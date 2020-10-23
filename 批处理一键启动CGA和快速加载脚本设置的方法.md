@@ -40,11 +40,9 @@
 
 -loadsettings 加载的个人配置路径
 
-* 范例 (启动两个CGA，间隔15秒)
+* 范例 (启动两个CGA)
 
 start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
-
-timeout 15
 
 start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
 
