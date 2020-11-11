@@ -30,4 +30,4 @@
 
 ![](/hzqst/CGAssistantJS/raw/master/img/39.png)
 
-不支持XP，请更新至Win7SP1以上版本
+不支持XP，请更换系统为Win7SP1或Win10
