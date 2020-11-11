@@ -25,3 +25,9 @@
 ![](/hzqst/CGAssistantJS/raw/master/img/36.png)
 
 有CGA相关进程正在运行中导致无法更新，请关闭所有的cga和魔力进程然后再试。
+
+### 提示 无法定位程序输入点 xxxxx 于 KERNEL32.dll 上。
+
+![](/hzqst/CGAssistantJS/raw/master/img/39.png)
+
+不支持XP，请更新至Win7SP1以上版本
