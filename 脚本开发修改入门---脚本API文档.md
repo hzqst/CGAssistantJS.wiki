@@ -365,7 +365,7 @@ cga.ENABLE_FLAG_FAMILY = 5 家族开关
 
 ***
 
-`Array(object) cga.GetPetsInfo()`
+`Array(object) cga.GetBankPetsInfo()`
 
 获取银行中所有宠物的信息，数组成员格式见cga.GetPetInfo，如返回结果中缺少某些条目说明该条目本来就不保存在银行的数据结构中。如果与cga本地服务连接中断则抛出异常。
 
