@@ -195,7 +195,7 @@ enable=true为开启，false为关闭
 
 `cga.EnableFlags(Integer index, Boolean enable)`
 
-效果同cga.SetPlayerFlagEnabled。如果与cga本地服务连接中断则抛出异常。
+效果同cga.SetPlayerFlagEnabled，区别在于cga.EnableFlags是直接发包修改开关状态而cga.SetPlayerFlagEnabled是模拟点击开关。如果与cga本地服务连接中断则抛出异常。
 
 ***
 
