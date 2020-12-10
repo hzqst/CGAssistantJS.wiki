@@ -319,15 +319,21 @@ cga.ENABLE_FLAG_FAMILY = 5 家族开关
 
 ***
 
+`Integer cga.GetBankGold()`
+
+获取银行中金钱数量，必须先与银行柜员对话才能获取到数据。如果与cga本地服务连接中断则抛出异常。
+
+***
+
 `Boolean cga.IsPetValid(Integer index)`
 
-判断index号宠物栏是否有宠物，index有效值为0\~4。如果与cga本地服务连接中断则抛出异常。
+判断index号宠物栏是否有宠物，index有效值为0\~4（代表身上）或100\~104（代表银行中）。如果与cga本地服务连接中断则抛出异常。
 
 ***
 
 `object cga.GetPetInfo(Integer index)`
 
-获取宠物栏第index(0\~4)格宠物的信息。如果与cga本地服务连接中断则抛出异常。
+获取宠物栏第index(0\~4)格或银行第index(100\~104)格宠物的信息。如果与cga本地服务连接中断则抛出异常。
 
 ```
 {
@@ -359,15 +365,23 @@ cga.ENABLE_FLAG_FAMILY = 5 家族开关
 
 ***
 
+`Array(object) cga.GetPetsInfo()`
+
+获取银行中所有宠物的信息，数组成员格式见cga.GetPetInfo，如返回结果中缺少某些条目说明该条目本来就不保存在银行的数据结构中。如果与cga本地服务连接中断则抛出异常。
+
+必须先与银行柜员对话一次之后才能获取到数据。
+
+***
+
 `Boolean cga.IsPetSkillValid(Integer index, Integer skill_index)`
 
-判断index(0\~4)号宠物栏的宠物的第skill_index(0\~9)号技能是否存在。如果与cga本地服务连接中断则抛出异常。
+判断index(0\~4，100\~104)号宠物栏的宠物的第skill_index(0\~9)号技能是否存在。如果与cga本地服务连接中断则抛出异常。
 
 ***
 
 `object cga.GetPetSkillInfo(Integer index, Integer skill_index)`
 
-获取index(0\~4)号宠物栏的宠物的第skill_index(0\~9)号技能。如果与cga本地服务连接中断则抛出异常。
+获取index(0\~4，100\~104)号宠物栏的宠物的第skill_index(0\~9)号技能。如果与cga本地服务连接中断则抛出异常。
 
 ```
 {
@@ -383,7 +397,7 @@ cga.ENABLE_FLAG_FAMILY = 5 家族开关
 
 `Array(object) cga.GetPetSkillsInfo(Integer index)`
 
-获取index(0\~4)号宠物栏的宠物的所有技能的信息，数组成员格式见cga.GetPetSkillsInfo。如果与cga本地服务连接中断则抛出异常。
+获取index(0\~4，100\~104)号宠物栏的宠物的所有技能的信息，数组成员格式见cga.GetPetSkillsInfo。如果与cga本地服务连接中断则抛出异常。
 
 ***
 
