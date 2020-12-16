@@ -474,7 +474,8 @@ cga.ENABLE_FLAG_FAMILY = 5 家族开关
   xpos : Integer 单位所在X坐标
   ypos : Integer 单位所在Y坐标
   item_count : Integer 单位所处位置的物品堆叠数量
-  injury : Integer 单位是否受伤（头上拐杖图标）
+  injury : Integer 单位头上图标，受伤的拐杖图标为1，其他生产系图标为2，可以同时拥有多种图标，其他图标请自行测试
+  icon : Integer 单位头上的生产系图标类型，9为制造、13为打针，其他类型请自行测试
   level : Integer 单位等级
   flags : Integer 单位标记，按位与或进行判断，flags & 256=玩家，flags & 1024=宝箱，flags & 4096=NPC，其他flags请自行摸索
   unit_name : String 单位名称
