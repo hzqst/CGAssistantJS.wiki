@@ -42,9 +42,9 @@
 
 * 范例 (启动两个CGA)
 
-start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\法师黑龙挂机.json"
 
-start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\build\法师黑龙挂机.json"
+start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst002 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\法师黑龙挂机.json"
 
 # 快速关闭所有CGA和魔力进程
 
