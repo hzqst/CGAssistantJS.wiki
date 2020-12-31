@@ -913,7 +913,7 @@ cb(null,
 
 `Boolean cga.SellNPCStore(Array(object) items)`
 
-向NPC出售物品，必须在向NPC出售的页面才有效。
+向NPC出售物品，必须在向NPC出售的页面才有效。如果背包中的物品不满足参数中填写的需求，则返回失败，否则返回成功。
 
 ```
 items=Array({
