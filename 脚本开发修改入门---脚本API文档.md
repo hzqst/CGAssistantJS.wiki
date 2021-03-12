@@ -120,7 +120,16 @@ Native API由node_cga.node导出
   petriding : Boolean 是否在骑宠
   name : String 玩家名称
   job : String 职业
-  titles : Array(String) 称号
+  titles : Array(String) 称号（注意：该数组中某些索引处可能包含空字符串，表明该索引处的称号可能曾被删除！）
+  persdesc : {
+    sell_icon : 卖（图标id） Integer
+    sell_string : 卖（文本） String
+    buy_icon : 买（图标id） Integer
+    buy_string : 买（文本） String
+    want_icon : 想要（图标id） Integer
+    want_string : 想要（文本） String
+    desc_string : 个人简介 String
+  }
   detail : {
     points_remain : 属性点：剩余点数
     points_endurance : 属性点：血
@@ -212,6 +221,9 @@ cga.ENABLE_FLAG_JOINTEAM = 2 组队开关
 cga.ENABLE_FLAG_CARD = 3 换片开关
 cga.ENABLE_FLAG_TRADE = 4 交易开关
 cga.ENABLE_FLAG_FAMILY = 5 家族开关
+
+cga.ENABLE_FLAG_AVATAR_PUBLIC = 100 是否公开个人简介资料（使用该API修改并不会刷新界面，实际上是修改成功的）
+cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true为前排
 ```
 
 ***
@@ -1300,6 +1312,48 @@ type=1时强制切图：如果玩家站在了某个传送门/楼梯上方却因�
 0=交易对话框
 
 1=战斗时的技能列表对话框
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
+`Boolean cga.ChangeNickName(String str)`
+
+修改玩家称号，最大允许16字节的字符串输入。
+
+修改成功返回true，长度超出允许范围则返回false。
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
+`Boolean cga.ChangeTitleName(Integer titleId)`
+
+修改特殊称号，titleId为称号在称号列表中的id，如果要取消特殊称号则填写titleId=-1。
+
+修改成功返回true，否则返回false。
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
+`cga.ChangePersDesc(Object obj)`
+
+修改个人简介，obj格式为：
+
+```
+{
+    sell_icon : 卖（图标id） Integer
+    sell_string : 卖（文本） String
+    buy_icon : 买（图标id） Integer
+    buy_string : 买（文本） String
+    want_icon : 想要（图标id） Integer
+    want_string : 想要（文本） String
+    desc_string : 个人简介 String
+}
+```
+
+不填写的项为保持原状。图标修改成功后可能不会立刻反应在界面上，但是别人看到的是修改后的，重新进入服务器即可刷新。
 
 如果与cga本地服务连接中断则抛出异常。
 
