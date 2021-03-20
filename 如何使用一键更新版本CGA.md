@@ -4,6 +4,8 @@
 
 更新完之后/CGAssistant目录下就是最新版本
 
+**请勿在压缩包中直接运行**
+
 ## 如何判断更新成功？
 
 ![](/hzqst/CGAssistantJS/raw/master/img/34.png)
