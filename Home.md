@@ -37,3 +37,5 @@ Windows7 SP1、Windows 8、Windows 8.1 或 Windows 10
 /leo 目录下的是群友“红叶散落”提供的第三方脚本
 
 /emogua 目录下的是群友“西瓜”提供的第三方脚本
+
+如有关于这些第三方脚本的bug，建议直接加群联系脚本作者本人向其反馈，因为他们基本不看GitHub。
