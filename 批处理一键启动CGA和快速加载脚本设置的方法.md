@@ -40,6 +40,22 @@
 
 -loadsettings 加载的个人配置路径
 
+-autocreatechara 自动创建人物打勾
+
+-createcharaname 自动创建的人物名称（最长19个字符）
+
+-createcharachara 自动创建的人物类型（1~28）
+
+-createcharaeye 自动创建的人物眼睛类型（1~5）
+
+-createcharamouth 自动创建的人物嘴巴类型（1~5）
+
+-createcharacolor 自动创建的人物颜色（1~4）
+
+-createcharapoints 自动创建的人物初始点数（必须是类似“0,15,0,15,0”这样的格式，按血攻防敏魔的顺序来填写）
+
+-createcharaelements 自动创建的人物初始水晶（必须是类似“0,0,5,5”这样的格式，按地水火风的顺序来填写）
+
 * 范例 (启动两个CGA)
 
 start CGAssistant.exe -gametype=4 -loginuser=***** -loginpwd=***** -gid=hzqst001 -server=8 -character=1 -autologin -autochangeserver -loadscript="I:\CGAssistant\build\通用挂机脚本.js" -scriptautorestart -loadsettings="I:\CGAssistant\法师黑龙挂机.json"
