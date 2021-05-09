@@ -42,7 +42,7 @@
 
 -autocreatechara 自动创建人物打勾
 
--createcharaname 自动创建的人物名称（最长19个字符）
+-createcharaname 自动创建的人物名称（最长16个字符 or 8个中文汉字）
 
 -createcharachara 自动创建的人物类型（1~28）
 
