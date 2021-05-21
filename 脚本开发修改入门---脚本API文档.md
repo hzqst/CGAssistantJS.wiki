@@ -1337,6 +1337,16 @@ type=1时强制切图：如果玩家站在了某个传送门/楼梯上方却因�
 
 ***
 
+`Boolean cga.ChangePetName(Integer petId, String name)`
+
+修改petid(0~4)位置的宠物的名称。
+
+修改成功返回true，否则返回false。
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
 `cga.ChangePersDesc(Object obj)`
 
 修改个人简介，obj格式为：
