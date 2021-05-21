@@ -371,6 +371,25 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
 
 ***
 
+`Array(object) cga.GetCardsInfo()`
+
+获取名片中所有的好友信息，数组成员格式如下：
+
+```
+{
+  name : String 好友名字
+  title : String 称号
+  level : Integer 等级
+  avatar : Integer 头像
+  server : Integer 所在线路，0为离线
+  index : Integer 序号
+}
+```
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
 `Array(object) cga.GetPetsInfo()`
 
 获取身上所有宠物的信息，数组成员格式见cga.GetPetInfo。如果与cga本地服务连接中断则抛出异常。
