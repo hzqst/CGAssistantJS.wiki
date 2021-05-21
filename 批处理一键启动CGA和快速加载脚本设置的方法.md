@@ -12,17 +12,17 @@
 
 * 参数说明：
 
--gametype 区服，道具电信填4，道具网通填40，其他服不支持
+-gametype=区服，道具电信填4，道具网通填40，其他服暂不支持
 
--loginuser 通行证账号
+-loginuser=通行证账号
 
--loginpwd 通行证密码
+-loginpwd=通行证密码
 
--gid 子账号
+-gid=子账号
 
--server 服务器线路，填1~10
+-server=服务器线路，填1~10
 
--character 1代表左边角色 2代表右边角色
+-character=1代表左边角色，2代表右边角色，3代表最高等级，4代表最低等级
 
 -autologin 自动登录打勾
 
@@ -30,7 +30,7 @@
 
 -autochangeserver 自动换线打勾
 
--loadscript 加载的脚本路径
+-loadscript=加载的脚本路径
 
 -scriptautorestart 脚本自动重启打勾
 
@@ -38,23 +38,23 @@
 
 -soulprotect 掉魂停止脚本打勾
 
--loadsettings 加载的个人配置路径
+-loadsettings=加载的个人配置路径
 
 -autocreatechara 自动创建人物打勾
 
--createcharaname 自动创建的人物名称（最长16个字符 or 8个中文汉字）
+-createcharaname=自动创建的人物名称（最长16个字符 or 8个中文汉字）
 
--createcharachara 自动创建的人物类型（1~28）
+-createcharachara=自动创建的人物类型（1~28）
 
--createcharaeye 自动创建的人物眼睛类型（1~5）
+-createcharaeye=自动创建的人物眼睛类型（1~5）
 
--createcharamouth 自动创建的人物嘴巴类型（1~5）
+-createcharamouth=自动创建的人物嘴巴类型（1~5）
 
--createcharacolor 自动创建的人物颜色（1~4）
+-createcharacolor=自动创建的人物颜色（1~4）
 
--createcharapoints 自动创建的人物初始点数（必须是类似“0,15,0,15,0”这样的格式，按血攻防敏魔的顺序来填写）
+-createcharapoints=自动创建的人物初始点数（必须是类似“0,15,0,15,0”这样的格式，按血攻防敏魔的顺序来填写）
 
--createcharaelements 自动创建的人物初始水晶（必须是类似“0,0,5,5”这样的格式，按地水火风的顺序来填写）
+-createcharaelements=自动创建的人物初始水晶（必须是类似“0,0,5,5”这样的格式，按地水火风的顺序来填写）
 
 * 范例 (启动两个CGA)
 
