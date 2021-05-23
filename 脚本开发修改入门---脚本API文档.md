@@ -270,7 +270,7 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
   name : String 技能名
   info : String 技能介绍
   level : Integer 和输入参数level一致
-  cost : Integer 耗蓝
+  cost : Integer 耗蓝（注意：这里无法正确获得制造类技能的耗蓝，制造类的具体耗蓝请参考cga.GetCraftInfo）
   flags : Integer 标记技能有哪些特性，具体作用自己摸索
   available : Boolean 当前是否可用
 }
@@ -742,7 +742,11 @@ cga.AsyncWaitMovement({
 
 `cga.LogBack()`
 
-登出回城，连续多次调用可能导致人物卡在登入点并且无法跟任何NPC对话从而导致脚本卡住，解决方法是登出服务器后再进。
+登出回城
+
+注意：连续多次调用可能导致人物卡在登入点并且无法跟任何NPC对话从而导致脚本卡住，解决方法是登出服务器后再进。
+
+注意：切屏状态下调用无效，必须在完全进入战斗(worldstatus==10 && gamestatus==4)或完全离开战斗(worldstatus==10 && gamestatus==3)后才可调用。
 
 如果与cga本地服务连接中断则抛出异常。
 
