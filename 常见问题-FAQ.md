@@ -12,20 +12,21 @@
 
 CGA不支持XP，建议换win10或者win7。
 
-## ywt登录器提示“无法启动客户端，可能因为程序更新失败”
+## 登录器提示“无法启动客户端，可能因为程序更新失败”
 
 你的魔力主程序cg_item_6000.exe被Windows安全中心当病毒杀掉了，去Windows安全中心恢复该文件并设置排除项，把cg_item_6000.exe加入Windows Defender的白名单，或者安装第三方杀毒软件以屏蔽Windows安全中心自带的防病毒功能即可。
 
 ## 无法启动此程序，因为计算机中丢失api-ms-win-crt-runtime-l1-1-0.dll
 
-安装vc运行库：
-https://aka.ms/vs/15/release/VC_redist.x86.exe
+安装vc运行库：vc_redist.x86.exe（在CGA根目录下）
+
+或者从微软下载：https://aka.ms/vs/16/release/VC_redist.x86.exe
 
 ## 运行脚本显示Cannot find module 'bindings'
 
 ![](/hzqst/CGAssistantJS/raw/master/img/23.png?raw=true)
 
-CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
+CGA主目录的CGAHook.dll被杀软删除（一般是360），请检查杀软隔离区从隔离区恢复并加入白名单。
 
 ## 附加进程失败，读取共享内存失败
 
@@ -45,55 +46,19 @@ CGA主目录的CGAHook.dll被杀软删除，请检查杀软隔离区。
 
 ![](/hzqst/CGAssistantJS/raw/master/img/22.png?raw=true)
 
+## 为什么游戏会自己闪退？
+
+设置**自动战斗+逃跑**的情况下，必须开启**高速战斗**，否则有必定会闪退。
+
+如果没有上述设置的情况下闪退，请前往issue处提交与闪退有关的详细信息。
+
 ## 为什么脚本自动寻路到某个地图之后就原地站着不继续走了？为什么脚本走到某个地方就会卡住？
 
 因为地图没探完，没有探索的黑色的区域是无法自动寻路的，你可以手动走一遍或者使用地图选项卡中的“下载地图”功能（可能需要等待几十秒才能下载完地图。
 
-## 如何在灵堂刷声望？
-
-加载 通用挂机脚本.js->灵堂门口->子插件添加回补提醒->ok->回廊护士回补->固定组队->回补血量随意写->5蓝回补
-
-不带宠（记得把装备全下了或者带800回力，否则很快身上装备就烂光了），如果是气绝可以把15改成5：
-
-![](/hzqst/CGAssistantJS/raw/master/img/12.png?raw=true)
-
-带宠（推荐7级以上的猪人，230的血量足够支撑你烧1500的蓝而不被小石像怪打死，太高级的可能会因为调教等级问题忠诚不够出现nono），如果是气绝可以把15改成5：
-
-![](/hzqst/CGAssistantJS/raw/master/img/13.png?raw=true)
-
-## 如何刷咬花
-
-加载 咬花.js 勾上 自动重启脚本，并如下设置
-
-![](/hzqst/CGAssistantJS/raw/master/img/14.png?raw=true)
-
-一般职业：
-
-![](/hzqst/CGAssistantJS/raw/master/img/15.png?raw=true)
-
-圣骑暗骑（不想逃跑损失声望上限）：
-
-![](/hzqst/CGAssistantJS/raw/master/img/16.png?raw=true)
-
-## 封印如何刷精灵盟约？
-
-自动战斗界面
-
-如图设置：第一行如果物品栏不包含@40则逃跑或登出，第二行设置使用物品：@40。
-
-![](/hzqst/CGAssistantJS/raw/master/img/25.png?raw=true)
-
-加载 通用挂机脚本.js->自己选择合适的练级地点(推荐营地)->子插件添加[回补提醒]->子插件添加[买封印卡]->ok->回廊护士回补->固定组队->设置一个合适的回补血量蓝量
-
-![](/hzqst/CGAssistantJS/raw/master/img/26.png?raw=true)
-
 ## 任务脚本如何使用？为什么我组队启动脚本之后就登出了？
 
 主目录下提供的几乎所有任务脚本都支持组队跑/单跑。组队跑需要自己先组好队，然后**队员先启动脚本，队长最后启动脚本**。如果是转职保证书脚本则必须在所有人启动脚本之后再输入数字启动指令。
-
-## 为什么自动战斗逃跑会让游戏闪退？
-
-自动战斗+逃跑必须开启高速战斗，否则有极高概率会闪退。
 
 ## 账号选项卡提示“登录被服务器拒绝 {result:-3}”
 
