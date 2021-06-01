@@ -14,7 +14,7 @@ CGA不支持XP，建议换win10或者win7。
 
 ## ywt登录器提示“无法启动客户端，可能因为程序更新失败”
 
-你的魔力主程序cg_item_6000.exe被Windows安全中心当病毒杀掉了，去Windows安全中心恢复该文件或者安装第三方杀毒软件以屏蔽Windows安全中心自带的防病毒功能即可。
+你的魔力主程序cg_item_6000.exe被Windows安全中心当病毒杀掉了，去Windows安全中心恢复该文件并设置排除项，把cg_item_6000.exe加入Windows Defender的白名单，或者安装第三方杀毒软件以屏蔽Windows安全中心自带的防病毒功能即可。
 
 ## 无法启动此程序，因为计算机中丢失api-ms-win-crt-runtime-l1-1-0.dll
 
