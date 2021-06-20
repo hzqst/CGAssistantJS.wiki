@@ -8,9 +8,9 @@
 
 或 https://gitee.com/hzqst/CGAssistantJS/issues
 
-如果你碰到问题建议先去“常见问题 FAQ”里查询，一般99%的问题在里面都能得到解答！
+如果你碰到问题建议先去**“常见问题 FAQ”**里查询，一般99%的问题在里面都能得到解答！
 
-入门使用脚本建议直接从根目录的"通用挂机脚本.js"开始学习
+入门使用脚本建议直接从根目录的**"通用挂机脚本.js"**（_不是文件夹！！！_）开始学习
 
 修改脚本文件建议使用[SublimeText](http://www.sublimetext.cn/) 或 [Visual Studio Code](https://code.visualstudio.com/)
 
