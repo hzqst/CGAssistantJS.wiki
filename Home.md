@@ -8,6 +8,8 @@
 
 或 https://gitee.com/hzqst/CGAssistantJS/issues
 
+### 第一次使用请务必读完以下内容：
+
 如果你碰到问题建议先去`常见问题 FAQ`里查询，一般99%的问题在里面都能得到解答！
 
 修改脚本文件建议使用[SublimeText](http://www.sublimetext.cn/) 或 [Visual Studio Code](https://code.visualstudio.com/)
