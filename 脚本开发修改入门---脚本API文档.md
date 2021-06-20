@@ -1,5 +1,5 @@
 # 序言
-CGAssistant的所有脚本使用javascript（ES6）编写，使用nodejs8.9.0作为运行环境。
+CGAssistant的所有脚本使用javascript（ES6）编写，使用nodejs14作为运行环境。
 
 ## 如果你对javascript（下称：JS）和nodejs完全不了解，那么建议你从零开始学习：
 
@@ -773,6 +773,14 @@ cga.AsyncWaitMovement({
 如果与cga本地服务连接中断则抛出异常。
 
 state=1为待命，2为战斗，3为休息，二进制位包含16为骑宠（2|16 = 18时代表战斗+骑宠，1|16 = 17时代表待命+骑宠，休息与骑宠冲突所以不存在3|16）
+
+***
+
+`cga.PlayGesture(Integer index)`
+
+播放某个动作（表情），index允许的值是0\~17。
+
+如果与cga本地服务连接中断则抛出异常。
 
 ***
 
