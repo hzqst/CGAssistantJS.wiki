@@ -10,9 +10,19 @@
 
 如果你碰到问题建议先去`常见问题 FAQ`里查询，一般99%的问题在里面都能得到解答！
 
+修改脚本文件建议使用[SublimeText](http://www.sublimetext.cn/) 或 [Visual Studio Code](https://code.visualstudio.com/)
+
 入门使用脚本建议直接从根目录的`通用挂机脚本.js`（_不是文件夹！！！_）开始学习
 
-修改脚本文件建议使用[SublimeText](http://www.sublimetext.cn/) 或 [Visual Studio Code](https://code.visualstudio.com/)
+**/通用挂机脚本 目录下的都是作为子插件/库文件自动加载的，不可直接手动加载使用！！！**
+
+/leo 目录下的是群友“红叶散落”提供的第三方脚本
+
+/emogua 目录下的是群友“西瓜”提供的第三方脚本
+
+以上第三方脚本使用前可能需要自行修改脚本中的配置（如队长名），具体如何修改请咨询群友或查询群共享中的攻略
+
+如有关于这些第三方脚本的bug，建议直接加群联系脚本作者本人向其反馈，因为他们基本不看GitHub。
 
 ## 特别声明
 
@@ -35,11 +45,3 @@
 Windows7 SP1、Windows 8、Windows 8.1 或 Windows 10
 
 （不支持Windows Vista和Windows XP及以下版本）
-
-**/通用挂机脚本 目录下的都是作为子插件/库文件自动加载的，不可直接手动加载使用！！！**
-
-/leo 目录下的是群友“红叶散落”提供的第三方脚本
-
-/emogua 目录下的是群友“西瓜”提供的第三方脚本
-
-如有关于这些第三方脚本的bug，建议直接加群联系脚本作者本人向其反馈，因为他们基本不看GitHub。
