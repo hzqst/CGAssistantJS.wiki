@@ -12,6 +12,8 @@
 
 入门使用脚本建议直接从根目录的"通用挂机脚本.js"开始学习
 
+修改脚本文件建议使用[SublimeText](http://www.sublimetext.cn/) 或 [Visual Studio Code](https://code.visualstudio.com/)
+
 ## 特别声明
 
 本项目仅供学习交流，禁止用于商业用途。
