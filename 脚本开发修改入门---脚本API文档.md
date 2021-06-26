@@ -388,6 +388,34 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
 
 如果与cga本地服务连接中断则抛出异常。
 
+`Array(object) cga.GetPicBooksInfo()`
+
+获取所有已解锁的图鉴信息，数组成员格式如下：
+
+```
+{
+  name : String 图鉴上记录的魔物名
+  can_catch: Integer 是否可捕获，0=不可捕捉，1=可以捕捉
+  card_type : Integer 使用卡片需求，0=无，1=必须银卡，2=必须金卡
+  race : Integer 种族
+  index : Integer 序号
+  image_id : Integer 图像id
+  rate_endurance : Integer 体力（星级评级），0=半颗星，3=2颗星，5=3颗星，9=5颗星
+  rate_strength : Integer 力量（星级评级）
+  rate_defense : Integer 强度（星级评级）
+  rate_agility : Integer 敏捷（星级评级）
+  rate_magical : Integer 魔法（星级评级）
+  element_earth : Integer 地属性
+  element_water : Integer 水属性
+  element_fire : Integer 火属性
+  element_wind : Integer 风属性
+  skill_slots : Integer 技能栏数量
+}
+```
+
+如果与cga本地服务连接中断则抛出异常。
+
+
 ***
 
 `Array(object) cga.GetPetsInfo()`
