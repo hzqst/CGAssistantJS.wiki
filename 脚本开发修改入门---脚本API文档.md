@@ -352,7 +352,7 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
   name : String 宠物名
   realname : String 宠物原始名称
   level : Integer 等级
-  race : Integer 种族
+  race : Integer 种族，0=人形系，1=龙系，2=不死系，3=飞行系，4=昆虫系，5=植物系，6=野兽系，7=特殊系，8=金属系，9=邪魔系
   loyality : Integer 忠诚度
   health : Integer 健康度，0为绿色，100为红色
   hp : Integer 当前血量
