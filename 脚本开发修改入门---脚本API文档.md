@@ -814,7 +814,7 @@ state=1为待命，2为战斗，3为休息，二进制位包含16为骑宠（2|1
 
 `Boolean cga.DeleteCard(Integer index, Boolean packetonly (optional) )`
 
-删除index位置的名片，index允许范围为0/~59，可以从`cga.GetCardsInfo()`获得名片信息对应的index。
+删除index位置的名片，index允许范围为0\~59，可以从`cga.GetCardsInfo()`获得名片信息对应的index。
 
 packetonly默认为false。如果packetonly为true则只向服务器发送删除名片的请求而不更新UI。
 
