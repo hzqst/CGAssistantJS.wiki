@@ -112,6 +112,8 @@ Native API由node_cga.node导出
   health : Integer 健康度，0为绿色，100为红色
   souls : Integer 掉魂数，0~5
   gold : Integer 金币
+  score: Integer 战绩
+  skillslots: Integer 技能栏数量 10~15
   unitid : Integer 单位ID
   petid : Integer 当前战斗的宠物ID，0~4或-1
   direction : Integer 面朝方向，0~7
@@ -354,6 +356,7 @@ cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true�
   level : Integer 等级
   race : Integer 种族，0=人形系，1=龙系，2=不死系，3=飞行系，4=昆虫系，5=植物系，6=野兽系，7=特殊系，8=金属系，9=邪魔系
   loyality : Integer 忠诚度
+  skillslots: Integer 技能栏数量
   health : Integer 健康度，0为绿色，100为红色
   hp : Integer 当前血量
   maxhp : Integer 最大血量
