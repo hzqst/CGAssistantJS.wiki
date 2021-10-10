@@ -1,7 +1,8 @@
 # 序言
+
 CGAssistant的所有脚本使用javascript（ES6）编写，使用nodejs14作为运行环境。
 
-## 如果你对javascript（下称：JS）和nodejs完全不了解，那么建议你从零开始学习：
+如果你对javascript（下称：JS）和nodejs完全不了解，那么建议你从零开始学习：
 
 [ES6](https://search.bilibili.com/all?keyword=ES6%E5%85%A5%E9%97%A8)
 
