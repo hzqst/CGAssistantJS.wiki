@@ -134,6 +134,7 @@ Native API由node_cga.node导出
   petriding : Boolean 是否在骑宠
   name : String 玩家名称
   job : String 职业
+  nick : String 玩家称号
   titles : Array(String) 称号（注意：该数组中某些索引处可能包含空字符串，表明该索引处的称号可能曾被删除！）
   persdesc : {
     sell_icon : 卖（图标id） Integer
