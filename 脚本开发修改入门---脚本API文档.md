@@ -13,7 +13,7 @@ CGAssistant的所有脚本使用javascript（ES6）编写，使用nodejs14作为
 
 建议使用[Visual Studio Code](https://code.visualstudio.com/)
 
-## js脚本入口
+## 脚本入口
 
 js脚本入口一般是
 
