@@ -27,6 +27,16 @@ CGA启动脚本时，nodejs会跟游戏内建立的本地服务器（端口号�
 
 进入回调(1)之后就可以开始真正调用cgaapi.js和node_cga.node中封装的所有功能了。
 
+## 可用环境变量
+
+`process.env.CGA_GAME_PORT` 游戏进程对外的API服务端口
+
+`process.env.CGA_GUI_PORT` CGAssistant进程对外提供的API服务端口
+
+`process.env.CGA_GUI_PID` CGAssistant进程的进程ID（PID）
+
+`process.env.CGA_DIR_PATH` CGAssistant根目录的绝对路径
+
 ## 高级API
 
 CGA的所有高级API都封装在\cgaapi.js中，开放给所有脚本进行调用。
