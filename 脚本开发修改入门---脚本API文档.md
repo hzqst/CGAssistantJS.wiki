@@ -125,6 +125,7 @@ Native API由node_cga.node导出
   gold : Integer 金币
   score: Integer 战绩
   skillslots: Integer 技能栏数量 10~15
+  use_title: Integer 当前使用的特殊称号index，从titles[]里找对应称号的中文名
   unitid : Integer 单位ID
   petid : Integer 当前战斗的宠物ID，0~4或-1
   direction : Integer 面朝方向，0~7
