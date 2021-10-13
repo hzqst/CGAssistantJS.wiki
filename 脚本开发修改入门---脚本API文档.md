@@ -840,6 +840,34 @@ packetonly默认为false。如果packetonly为true则只向服务器发送删除
 
 ***
 
+`Boolean cga.SendMail(Integer index, String msg)`
+
+给index位置的名片的好友发送邮件，index允许范围为0\~59。
+
+可以从`cga.GetCardsInfo()`获得名片信息对应的index。
+
+msg最大支持1023个字符
+
+如果与cga本地服务连接中断则抛出异常。
+
+如果index位置不存在名片信息，则返回false，否则返回true。
+
+***
+
+`Boolean cga.SendPetMail(Integer index, Integer petid, Integer itempos, String msg)`
+
+给index位置的名片的好友发送宠物邮件，index允许范围为0\~59，使用petid位置的宠物，发送itempos(0\~19)位置的物品。
+
+可以从`cga.GetCardsInfo()`获得名片信息对应的index。
+
+msg最大支持599个字符
+
+如果与cga本地服务连接中断则抛出异常。
+
+如果index位置不存在名片信息，或不存在petid的宠物，或不存在itempos的物品，则返回false，否则返回true。
+
+***
+
 `Boolean cga.DropItem(Integer index)`
 
 丢弃index号物品栏的物品，丢弃成功返回true，否则返回false。
