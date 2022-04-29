@@ -36,7 +36,9 @@ CGA启动脚本时，nodejs会跟游戏内建立的本地服务器（端口号�
 
 `process.env.CGA_GUI_PID` CGAssistant进程的进程ID（PID）
 
-`process.env.CGA_DIR_PATH` CGAssistant根目录的绝对路径
+`process.env.CGA_DIR_PATH` CGAssistant根目录的绝对路径(本机默认字符编码，中文系统为ANSI/GB2312)
+
+`process.env.CGA_DIR_PATH_UTF8` CGAssistant根目录的绝对路径(UTF-8编码)，require引入时需要使用UTF-8编码
 
 ## 高级API
 
