@@ -84,6 +84,21 @@ Native API由node_cga.node导出
 
 ***
 
+`cga.GetGameServerInfo()`
+
+返回游戏服务器的基本信息。格式如下：
+
+```
+{
+String ip 服务器IP
+Integer port 服务器端口
+}
+```
+
+如果与cga本地服务连接中断则抛出异常。
+
+***
+
 `Integer cga.GetBGMIndex()`
 
 获取当前BGM（背景音乐）索引号，通常BOSS战的BGM为14。必须打开游戏音效（音量可以为0）才能获取到正确值否则永远为0。如果与cga本地服务连接中断则抛出异常。
