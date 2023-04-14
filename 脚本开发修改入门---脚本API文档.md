@@ -221,13 +221,11 @@ enable=true为开启，false为关闭
 
 `cga.EnableFlags(Integer index, Boolean enable)`
 
-效果同cga.SetPlayerFlagEnabled，区别在于cga.EnableFlags是直接发包修改开关状态而cga.SetPlayerFlagEnabled是模拟点击开关。如果与cga本地服务连接中断则抛出异常。
+对于index=0~5的效果同cga.SetPlayerFlagEnabled，区别在于cga.EnableFlags是直接发包修改开关状态，而cga.SetPlayerFlagEnabled是模拟点击右上角UI按钮。
 
-***
+对于其他index，则是直接发包并修改开关状态。
 
-`Boolean cga.IsPlayerFlagEnabled(Integer index)`
-
-获取左上角面板的开关状态，返回true为开启，false为关闭。如果与cga本地服务连接中断则抛出异常。
+如果与cga本地服务连接中断则抛出异常。
 
 index可选项：
 
@@ -238,6 +236,28 @@ cga.ENABLE_FLAG_JOINTEAM = 2 组队开关
 cga.ENABLE_FLAG_CARD = 3 换片开关
 cga.ENABLE_FLAG_TRADE = 4 交易开关
 cga.ENABLE_FLAG_FAMILY = 5 家族开关
+cga.ENABLE_FLAG_SHOWPETS = 6 是否显示宠物
+
+cga.ENABLE_FLAG_AVATAR_PUBLIC = 100 是否公开个人简介资料（使用该API修改并不会刷新界面，实际上是修改成功的）
+cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true为前排
+```
+
+***
+
+`Boolean cga.IsPlayerFlagEnabled(Integer index)`
+
+获取左上角（或右上角）面板的开关状态，返回true为开启，false为关闭。如果与cga本地服务连接中断则抛出异常。
+
+index可选项：
+
+```
+cga.ENABLE_FLAG_PK = 0 PK开关
+cga.ENABLE_FLAG_TEAMCHAT = 1 队聊开关
+cga.ENABLE_FLAG_JOINTEAM = 2 组队开关
+cga.ENABLE_FLAG_CARD = 3 换片开关
+cga.ENABLE_FLAG_TRADE = 4 交易开关
+cga.ENABLE_FLAG_FAMILY = 5 家族开关
+cga.ENABLE_FLAG_SHOWPETS = 6 是否显示宠物
 
 cga.ENABLE_FLAG_AVATAR_PUBLIC = 100 是否公开个人简介资料（使用该API修改并不会刷新界面，实际上是修改成功的）
 cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true为前排
