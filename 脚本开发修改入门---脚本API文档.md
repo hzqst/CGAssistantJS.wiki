@@ -259,7 +259,7 @@ cga.ENABLE_FLAG_TRADE = 4 交易开关
 cga.ENABLE_FLAG_FAMILY = 5 家族开关
 cga.ENABLE_FLAG_SHOWPETS = 6 是否显示宠物
 
-cga.ENABLE_FLAG_AVATAR_PUBLIC = 100 是否公开个人简介资料（使用该API修改并不会刷新界面，实际上是修改成功的）
+cga.ENABLE_FLAG_AVATAR_PUBLIC = 100 是否公开个人简介资料
 cga.ENABLE_FLAG_BATTLE_POSITION = 101 人物战斗位置（前排后排）true为前排
 ```
 
